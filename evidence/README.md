@@ -1,6 +1,6 @@
 # Selected security validation evidence
 
-Original interface and terminal excerpts are included to demonstrate the tested access decisions and identity configurations. Relevant regions were selected to exclude personal identifiers and credentials.
+Original interface and terminal excerpts are included to demonstrate the tested access decisions and identity configurations. 
 
 | Evidence | Security control |
 | --- | --- |
@@ -14,6 +14,6 @@ Original interface and terminal excerpts are included to demonstrate the tested 
 | [Confidential client settings](08-confidential-client.png) | Client authentication and service-account capability |
 | [Google sign-in option](09-google-sign-in-option.png) | Federated identity |
 
-Passwords, password hashes, OAuth client secrets, JWTs, OTP enrollment secrets, personal account details and student identifiers are not distributed.
+Passwords, password hashes, OAuth client secrets, JWTs, OTP enrollment secrets, personal account details and student identifiers are excluded for security and privacy purposes.
 
 [Project overview](../README.md)
